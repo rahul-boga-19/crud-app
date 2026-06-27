@@ -216,11 +216,11 @@ Frontend runs at: `http://localhost:5173`
 
 This project is open source and available under the [MIT License](LICENSE).
 
-##server/.env
+## server/.env
 
-PORT=5000
-DB_HOST=localhost
-DB_PORT=5432
-DB_USER=postgres
-DB_PASSWORD=yourpassword
-DB_NAME=pern_crud_db
+- PORT=5000
+- DB_HOST=localhost
+- DB_PORT=5432
+- DB_USER=postgres
+- DB_PASSWORD=yourpassword
+- DB_NAME=pern_crud_db
