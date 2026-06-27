@@ -1,4 +1,4 @@
-<img width="1915" height="861" alt="Screenshot 2026-06-27 191448" src="https://github.com/user-attachments/assets/f0503e03-9aa3-4d4b-b655-9ce104abe337" /><img width="1916" height="867" alt="Screenshot 2026-06-27 191108" src="https://github.com/user-attachments/assets/1926ba4a-459b-4564-ba40-95391737f38a" /># 📝 CRUD App — PERN Stack CRUD App
+# 📝 CRUD App — PERN Stack CRUD App
 
 A full-stack **Task Manager** web application built with the **PERN stack** (PostgreSQL, Express.js, React, Node.js).
 Supports full Create, Read, Update, and Delete operations with a clean and responsive UI.
